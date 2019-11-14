@@ -11,6 +11,8 @@ Machine learning for biomedical imaging often suffers from a lack of labelled tr
 
 [Paper here](http://proceedings.mlr.press/v102/bass19a/bass19a.pdf)
 
+*** 
+
 ## Discussion Points
 1. Would this be as effective on a multi-class problem? Could it work on more complex anatomy, e.g. for MRI or CT synthesis?
 
