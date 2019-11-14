@@ -1,4 +1,5 @@
 **Presented by Liane**
+
 8th of June 2019
 
 ### Unsupervised Data Imputation via Variational Inference of Deep Subspaces
@@ -23,6 +24,7 @@ A wide range of systems exhibits high dimensional incomplete data. Accurate esti
 
 **Pros**
 * Unsupervised imputation of missing data using a general probabilistic model that describes sparse high dimensional imaging data.
+
 **Drawbacks**
 * Likelihood is intractable, requires approximations.
 
