@@ -13,8 +13,21 @@ The ability to learn tasks in a sequential fashion is crucial to the development
 ***
 
 ## Discussion Points
+
 **Comparison with the work proposed by Hinton *et al.***
+
 * Distillation loss (Hinton, 2015) can be used to address catastrophic forgetting;
 * Activation of the last layer is compared between two networks (or the same, but different iterations) and the cross-entropy is used as a loss function;
-* Hinton et al. argue that by playing around with the softmax temperature they can teach a network what makes a datapoint part of one class, and not another;
+* Hinton et al. argue that by playing around with the softmax temperature they can teach a network what makes a datapoint part of one class, and not another.
+
+**Pros and Drawbacks**
+* Will the EWC also preserve this knowledge?
+* Which would be preferable for preventing/lessening catastrophic forgetting?
+
+## Aplications to MI field
+* Micro-bleeds segmentation;
+* Unbalanced datasets.
+
+## Presentation
+[Presentation here](https://github.com/KCL-BMEIS/Methods_JournalClub/tree/master/Elastic_Weight_Consolidation)
 
