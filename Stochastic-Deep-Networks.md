@@ -23,10 +23,8 @@ Machine learning is increasingly targeting areas where input data cannot be accu
 * Computationally expensive;
 * The data is not in the correct form -> it needs to be re-designed, encoded etc...
 
-## Related work and Application to the medical imaging field
-* It is relatable with Non-local NN
 
-### Applications:
+## Application to the medical imaging field
 *Methods*
 * Registration;
 * Probabilistic ground truth for segmentation from clinicians;
