@@ -13,15 +13,23 @@ A wide range of systems exhibits high dimensional incomplete data. Accurate esti
 
 ## Discussion Points
 * Is it possible to use this approach for estimation of biomarkers instead of images?
- ** Yes. Still using deep learning?
-Can the decoder and encoder be replaced by kernel functions?
-Yes.
-Can it be included in a classification task?
-Yes.
-How to do multiple imputation from different tasks? I.e., different sources of information being used to estimated the missing values.
-Ideas?
-How much impact has this for the images that should contain some intensity based features?
-Ideas?
-Is it possible to use a non-Gaussian posterior?
-Hope so.
-Can it be reformulated as a disease progression model?
+ *Yes. Still using deep learning?*
+
+* Can the decoder and encoder be replaced by kernel functions?
+* Can it be included in a classification task? *Yes.*
+* How to do multiple imputations from different tasks? I.e., different sources of information being used to estimate the missing values.
+* How much impact has this for the images that should contain some intensity-based features?
+* Can it be reformulated as a disease progression model?
+
+**Pros**
+* Unsupervised imputation of missing data using a general probabilistic model that describes sparse high dimensional imaging data.
+**Drawbacks**
+* Likelihood is intractable, requires approximations.
+
+## Applications to MI field
+* Synthesis of missing MRI modalities;
+* Imputation of missing values/voxels -> such as biomarkers.
+* Particularly useful for small datasets.
+
+## Presentation
+[Presentation here](https://github.com/KCL-BMEIS/Methods_JournalClub/tree/master/Data_Imputation_Variational_Inference)
