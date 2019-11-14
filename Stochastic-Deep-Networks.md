@@ -1,8 +1,8 @@
-# Stochastic Deep Networks
-
 **Presented by Samuel**
 
 *27th of June 2019*
+
+### Stochastic Deep Networks
 
 Gwendoline de Bie, Gabriel Peyré, Marco Cuturi (2018)
 
