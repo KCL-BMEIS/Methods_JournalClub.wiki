@@ -14,7 +14,7 @@ Machine learning is increasingly targeting areas where input data cannot be accu
 
 
 ## Discussion Points
-**The paper considers probability distributions as input and output, what are the benefits/drawbacks of this paradigm?**
+**The paper considers probability distributions as input and output. What are the benefits/drawbacks of this paradigm?**
 * Considering the uncertainty of the samples can be useful when the knowledge about the sample itself is not good. On the other hand, we can derive the sample from other estimations (such as imputation). 
 * The method compresses the information to go from a point in a high dimensional space into a distribution lying in lower-dimensional space. 
 
@@ -35,5 +35,6 @@ Machine learning is increasingly targeting areas where input data cannot be accu
 *Clinical data*
 * Cardiac mesh
 
+[Presentation here](https://github.com/KCL-BMEIS/Methods_JournalClub/tree/master/Stochastic_Deep_Networks)
 
 
