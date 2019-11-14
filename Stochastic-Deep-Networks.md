@@ -34,6 +34,7 @@ Machine learning is increasingly targeting areas where input data cannot be accu
 *Clinical data*
 * Cardiac mesh
 
+## Presentation
 [Presentation here](https://github.com/KCL-BMEIS/Methods_JournalClub/tree/master/Stochastic_Deep_Networks)
 
 
